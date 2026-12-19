@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自己紹介-鈴木優作</title>
+</head>
+<body>
+<h1>自己紹介</h1> 
+<h2>プロフィール</h2>
+<p>名前: 鈴木優作</p>
+<p>年齢: 25歳</p>
+<p>出身地: 神奈川県</p>
+<p>趣味: 旅行、新しいことに挑戦すること</p>
+
+<h2>好きなもの</h2>
+<ul>
+<li>ナス</li>
+<li>エビ</li>
+<li>海鮮</li>
+</ul>
+
+<h2>来年の目標</h2>
+<ol>
+<li>自分の事業を持つ</li>
+<li>5ヵ国、海外旅行に行く</li>
+<li>東京に住む</li>
+</ol>
+
+<h2>リンク</h2>
+<a href="https://github.com/yuusaku-suzuki"
+target="_blank">私のGithub</a>
+
+
+<h2>好きな風景</h2>
+<img
+src="landscape.jpg" 
+alt="好きな風景"
+width="400">
+
+<h2>お問い合わせ</h2>
+<form action="/submit" method="post">
+
+<div>
+<label for="contact-name">お名前:</label>
+<input type="text"　name="name"
+id="contact-name" required>　
+</div>
+
+<div>
+<label for="contact-category">お問い合わせ種別:</label>
+<select name="contact-category" id="category">
+<option 
+value="">-- 選択してください --</option>
+<option value="general">一般的なお問い合わせ</option>
+<option value="feedback">ご意見・ご要望</option>
+</select>
+</div>
+
+<div>
+<label for="contact-message">お問い合わせ内容:</label>
+<textarea name="message" id="contact-message" rows="5" required></textarea>
+</div>
+
+<div>
+<button type="submit">送信する</button>
+</div>
+</form>
+</body>
+</html>
